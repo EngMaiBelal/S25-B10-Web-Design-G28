@@ -1,0 +1,5 @@
+doctype, head, body , element, tag, attributes, empty element(br, hr, img)
+paragraph, favicone, button, hyper link ,bookmark ,target, title 
+paths (relative, absolute)
+img, image map, alt ,clicable image, lists (ol, ul, dl)
+table

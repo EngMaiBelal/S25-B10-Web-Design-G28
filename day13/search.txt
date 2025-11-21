@@ -1,0 +1,7 @@
+// with() Method, copewithin() --> in Array
+// HTML collection , Node list
+
+
+
+///////////////////////////////////////////////////////////////////
+dom(clone, btn, counter), form validation, string method , bom , sweet alert

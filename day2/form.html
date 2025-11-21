@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+
+<body>
+    <!-- 3 levels validations , html, js, backend -->
+    <form action="index.html" target="" method="POST">
+        <fieldset>
+            <legend>Registeration</legend>
+            <!-- <form action="index.html"> -->
+            <!-- input types -->
+            <label for="fname">first Name</label><br>
+            <input type="text" id="fname" placeholder="enter fname" name="fname" autocomplete="off">
+            <br><br>
+            <label for="lname">Last Name</label><br>
+            <input type="text" id="lname" value="Ahmed" name="lname" >
+            <br><br>
+
+            <label for="myEmail">Email</label><br>
+            <input type="email" id="myEmail" name="email">
+            <br><br>
+            <label for="myPass">Password</label><br>
+            <input type="password" id="myPass" name="password">
+            <br><br>
+
+            <!-- radiobox -->
+            <!-- <p>please choose the fav lang</p>
+         <input type="radio" id="lang1" name="favlang" value="html">
+         <label for="lang1">HTML</label>
+         <br>
+         <input type="radio" id="lang2" name="favlang" value="js">
+         <label for="lang2">JS</label>
+         <br>
+         <input type="radio" id="lang3" name="favlang" value="css">
+         <label for="lang3">CSS</label>
+         <br>
+
+         <p>please choose the languages</p>
+         <input type="checkbox" id="flang" name="flang" value="english">
+         <label for="flang">English</label>
+         <br>
+         <input type="checkbox" id="slang" name="slang" value="french">
+         <label for="slang">French</label>
+         <br>
+         <input type="checkbox" id="thirdLang" name="tlang" value="arabic">
+         <label for="thirdLang">Arabic</label>
+         <br> -->
+            <!-- <input type="color" name="color" id="" value="#00ff00">
+         <input type="date" name="myBirthday"><br>
+         <input type="file" name="file"><br>
+         <input type="hidden" name="mobile" value="active"> 
+        <input type="number" name="age" min="10" max="60"><br>
+        <input type="range" name="score" min="0" max="60"> -->
+
+            <select name="country" id="">
+                <option value="egypt">Egypt</option>
+                <option value="cairo">Cairo</option>
+                <option value="alex">Alex</option>
+            </select>
+
+            <input list="x" name="browser">
+            <datalist id="x">
+                <option value="Edge">
+                <option value="Firefox">
+                <option value="Chrome">
+            </datalist>
+
+            <textarea name="" rows="5" cols="20">
+
+            </textarea>
+
+
+
+            <input type="submit" value="login">
+            <!-- <input type="reset" value="reset"> -->
+            <!-- <button>Submit</button> -->
+            <!-- <button name="login">Login</button>
+        <button name="register">register</button> -->
+        </fieldset>
+    </form>
+
+    <!-- <input type="button" value="Click Me!">
+    <button> Click Me </button> -->
+
+</body>
+
+</html>
+
+<!-- restrictions  -->
+<!-- media -->
+
+<!-- <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}"> -->
+

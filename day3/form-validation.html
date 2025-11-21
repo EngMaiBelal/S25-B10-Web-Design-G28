@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+
+<body>
+    <!-- 3 levels validations , html, js, backend -->
+    <form>
+        <label for="fname">first Name</label><br>
+        <input type="text" id="fname" placeholder="enter fname" name="fname" autocomplete="off" minlength="3"
+            maxlength="50" required size="60" autofocus>
+        <br><br>
+        <label for="lname">Last Name</label><br>
+        <!-- <input type="text" id="lname" value="Ahmed" name="lname" readonly> -->
+        <input type="text" id="lname" value="Ahmed" name="lname" disabled>
+        <br><br>
+
+        <label for="myEmail">Email</label><br>
+        <input type="text" id="myEmail" name="email" pattern="" required>
+        <br><br>
+        <label for="myPass">Password</label><br>
+        <input type="password" id="myPass" name="password">
+        <br><br>
+        <label for="myAge">Age</label><br>
+        <input type="number" id="myAge" name="age" min="10" max="50">
+        <br><br>
+
+        <label for="myFiles">please upload your cv:</label><br>
+        <input type="file" id="myFiles" name="files" multiple>
+        <br><br>
+
+        <select name="country" id="">
+            <option value="egypt">Egypt</option>
+            <option value="cairo" selected>Cairo</option>
+            <option value="alex">Alex</option>
+        </select><br>
+
+        <textarea name="" rows="5" cols="20">
+
+            </textarea>
+
+        <!-- radiobox -->
+        <!-- <p>please choose the fav lang</p>
+         <input type="radio" id="lang1" name="favlang" value="html">
+         <label for="lang1">HTML</label>
+         <br>
+         <input type="radio" id="lang2" name="favlang" value="js">
+         <label for="lang2">JS</label>
+         <br>
+         <input type="radio" id="lang3" name="favlang" value="css">
+         <label for="lang3">CSS</label>
+         <br>
+        -->
+         <p>please choose the languages</p>
+         <input type="checkbox" id="flang" name="flang" value="english">
+         <label for="flang">English</label>
+         <br>
+         <input type="checkbox" id="slang" name="slang" value="french">
+         <label for="slang">French</label>
+         <br>
+         <input type="checkbox" id="thirdLang" name="tlang" value="arabic" checked>
+         <label for="thirdLang">Arabic</label>
+         <br>
+
+
+
+
+        <input type="submit" value="login">
+    </form>
+</body>
+
+</html>
+
+<!-- media -->
+<!-- pattern email -->

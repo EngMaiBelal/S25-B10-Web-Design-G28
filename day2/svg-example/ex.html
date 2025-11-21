@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SVG with CSS</title>
+  <style>
+    /* Style for the circle */
+    .my-circle {
+      fill: lightblue;       /* Inner color */
+      stroke: darkblue;      /* Border color */
+      stroke-width: 3;       /* Border thickness */
+      transition: fill 0.3s ease;
+    }
+
+    /* Hover effect */
+    .my-circle:hover {
+      fill: tomato;
+    }
+
+    /* Style for the rectangle */
+    .my-rect {
+      fill: lightgreen;
+      stroke: green;
+      stroke-width: 2;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>SVG with CSS Example</h2>
+
+  <svg width="200" height="200" viewBox="0 0 200 200">
+    <!-- Circle -->
+    <circle cx="100" cy="100" r="60" class="my-circle" />
+    
+    <!-- Rectangle -->
+    <rect x="20" y="20" width="60" height="40" class="my-rect" />
+  </svg>
+
+</body>
+</html>

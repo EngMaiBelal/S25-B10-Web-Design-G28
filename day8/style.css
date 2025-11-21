@@ -1,0 +1,45 @@
+:root{
+    --main-color: red;
+}
+
+.card-parent{
+    width:80%;
+    margin: auto;
+    /* display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; */
+    height:200vh
+}
+
+
+.card-custom{
+    width: 30%;
+}
+#main-link{
+    color: var(--main-color);
+    background-color: blue;
+}
+.my-alert{
+    width: 50%;
+    margin: auto;
+    color: white;
+    background-color: black;
+}
+
+/* //////////////////////////////////////////////////// */
+
+
+.section{
+    background-image: url("task-images/hero-bg\ \(1\).jpg");
+  
+    background-position: center;
+    background-size: cover;
+    
+}
+a.navbar-brand{
+    color: orange !important;
+}
+.nav-item a{
+    color: orange !important;
+
+}

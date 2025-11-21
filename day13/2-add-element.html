@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DOM in JS</h1>
+    <div id="demo">
+        <!-- demo content -->
+        <h2>Image Cards</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+    <button id="addBtn">Add Image</button>
+    <button id="delBtn"> Remove Image</button>
+    <script>
+        const addBTN = document.getElementById("addBtn");
+        const delBTN = document.getElementById("delBtn");
+        const mainSec = document.getElementById("demo");
+        addBTN.addEventListener("click", function(){
+            const newImg = document.createElement("img");//<img>
+            newImg.setAttribute("src", "avatar-01.jpg");
+            mainSec.appendChild(newImg);
+        });
+        delBTN.addEventListener("click", function(){
+            // console.log( mainSec.lastElementChild);
+            mainSec.lastElementChild.remove();
+        // console.log(mainSec.firstChild); // space, comments, element
+        // console.log(mainSec.firstElementChild);
+        // console.log(mainSec.lastChild); // space, comments, element
+        // console.log(mainSec.lastElementChild);
+        // console.log(mainSec.children[0]);
+        // console.log(mainSec.previousSibling);
+        // console.log(mainSec.previousElementSibling);
+        // console.log(mainSec.nextSibling);
+        // console.log(mainSec.nextElementSibling);
+        });
+    </script>
+</body>
+</html>

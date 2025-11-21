@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <button id="assignBtn" onclick="test()">Assign test</button>
+    <button id="backBtn" onclick="backFun()">back</button>
+    <button id="forwardBtn" onclick="forwardFun()">forward</button>
+    <button id="goBtn" onclick="goTwoStepback()">back two step</button>
+    <script>
+        function test(){
+            window.location.assign("test.html")
+        }
+        function backFun(){
+            window.history.back();
+        }
+        function forwardFun(){
+            history.forward(); 
+        }
+        function goTwoStepback(){
+            history.go(-2); 
+
+        }
+    </script>
+</body>
+</html>

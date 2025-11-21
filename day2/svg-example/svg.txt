@@ -1,0 +1,9 @@
+fill  يحدد اللون الداخلي للشكل
+
+stroke يحدد لون الخط الخارجي
+
+stroke-width سمك الخط الخارجي
+
+opacity الشفافية.
+
+transform -- > translate, rotate, scale.

@@ -1,0 +1,117 @@
+
+
+/* body{
+    height: 2000px;
+    background-color: deeppink;
+} */
+#demo{
+    /* background-color: blue; */
+    /* margin-top: 50px;
+    margin-left: 20px; */
+    /* margin: top right bottom left */
+    /* margin: 10px 20px 15px 5px; */
+    /* margin: 10px 5px; */
+    /* margin: 10px 5px 10px 5px; */
+    /* margin: 10px 5px 7px; */
+    /* 10px 5px 7px  5px */
+    /* margin: 10px 0px; */
+    width: 50%;
+    margin: auto;
+    /* border: 3px solid red; */
+    padding: 10px 20px 7px;
+    /* padding-top: 10px */
+    /* color:red; */
+    /* border-bottom-style: solid;
+    border-top-style: dotted;
+    border-right-style: dashed;
+    border-left-style:double;
+    border-color: green;
+    border-width: 5px; */
+    /* border-bottom: 2px solid green; */
+    /* border-style: solid dashed solid; */
+    /* by default --> color the same color content 
+    width: 2px */
+    border: 5px solid green;
+    border-radius: 10px;
+    /* text-align: center; */
+    /* text-decoration:underline line-through; */
+    /* text-decoration-line: underline;
+    text-decoration-style: dotted;
+    text-decoration-color: red;
+    text-decoration-thickness: 20px; */
+    text-transform: uppercase;
+    /* text-shadow: 2px 5px red; */
+    box-shadow: 5px 5px 5px lightgray;
+    /* font-family: cursive; */
+    font-style: italic;
+    
+
+}
+div{
+    /* border: 3px solid; */
+    /* height: 20vh; */
+    /* margin:20px; */
+}
+.sec1{
+    border: 3px solid;
+    /* margin: 5px; */
+}
+.sec2{
+    /* margin: 20px; */
+    background-color: blue;
+
+}
+button{
+    border: none;
+    background-color: blueviolet;
+}
+.circle{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%
+}
+/*Simple selector*/
+/* id, class, tagname, * , grouping */
+/* .ex {
+    color:red
+}
+div.ex{
+    color:blue;
+} */
+
+/*combinator selector*/
+/* matches all elements that are descendants (children, grandchildren, etc.) of a specified element. */
+/* div p{
+    background-color: red;
+} */
+p{
+    text-align:justify;
+    /* font-weight: bold; */
+    /* font-size: 20px; */
+
+}
+/* parent , child
+div p   // direct, undirect
+div > p // direct child
+
+siblings
+div + p // first next sibling
+div ~ p // all next sibling */
+a{
+    text-decoration: none;
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+table{
+    border-collapse: collapse;
+}
+td{
+    border: 2px solid gray;
+}
+.color-table{
+    color:red;
+}

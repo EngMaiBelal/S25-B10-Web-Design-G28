@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    border: 2px solid black;
+    height: 200vh;
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items: center
+}
+.card{
+    width: 600px;
+    border: 2px solid #ddd;
+    background-color: aqua;
+    /* height:40vh; */
+}
+.card img{
+    width: 70%;
+}
+.margin-custom{
+    /* margin: 20px; */
+}
+.card1{
+    /* order:3; */
+    /* flex-grow: 1; */
+    /* align-self:flex-start; */
+    /* flex-basis:500px; */
+}
+.card2{
+    /* order:1; */
+    /* flex-grow: 1; */
+}
+.card3{
+    /* order:2; */
+    /* flex-grow: 8; */
+    /* align-self: flex-end; */
+}
+
+/*items*/
+/* order = 0      => arrange items*/
+/* flex-grow: 0   => increasing element*/
+/* flex-shrink: 1 => decresing element*/
+/* align-self     => override align-items in parent*/
+/* flex-basis     => equal Height or Width based on direction, high periority*/
+/* flex short-hand*/
+
+
+
+/* container properties*/
+/*display : flex,  flex direction, flex-wrap*/
+/* flex Alignment*/
+
+/* justify-content --> main-axis
+/* align-items     --> y-axis */
+
+/* align-content similar to align-items--> wrapping */
+
+/* task */
+.section-welcome{
+    height: 100vh;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border:2px solid black
+}
+.welcome-content,.image-content {
+    background-color: aquamarine;
+    width: 40%;
+    height: 70vh;
+}

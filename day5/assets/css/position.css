@@ -1,0 +1,86 @@
+*{
+    margin:0
+}
+
+body{
+    height: 3000px;
+}
+.card{
+    width:300px;
+    height:150px;
+    border: 3px solid;
+    /* margin: 5px 0; */
+    position: absolute;
+}
+.red{
+    background-color: red;
+    /* position: fixed; */
+    /* right, left, top, bottom  */
+    /* bottom:0px;
+    right:0px; */
+    /* position:sticky;
+    top:0 */
+    top:20px;
+    z-index: 5;
+}
+.green{
+    background-color: green;
+    /* position: absolute;
+    left: 200px;
+    top: 10px; */
+
+    /* position: relative;
+    left: 200px;
+    top:50px; */
+    /* position:sticky;
+    top: 10px; */
+    left: 50px;
+    top:50px;
+    z-index:4;
+
+}
+.blue{
+    background-color: blue;
+    left: 100px;
+    top: 100px;
+    z-index: -1;
+}
+
+.orange{
+    background-color: orange;
+    left: 150px;
+    top: 150px;
+    z-index: 2;
+}
+/* position static --> default */
+/* position fixed */
+    /* 1) remove document flow
+    2) fixed when scrolling
+    3) move according to view port */
+/* position absolute*/
+    /* 1) remove document flow
+    2) not fixed when scrolling
+    3) move according to parent .... */
+/* position relative*/
+/*  1) save it`s position
+    2) move according it`s position
+    3) not fixed when scrolling
+*/
+
+/* position sticky*/
+/*  1) save it`s position
+    3) fixed when scrolling based on top
+*/
+
+
+/* .card-image{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: red;
+    background-repeat: no-repeat; 
+    background-image: url("../../../day1/images/download.png");
+} */
+
+
+

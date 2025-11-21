@@ -1,0 +1,76 @@
+ /* .demo{
+            width: 50%;
+            height: 40vh;
+            margin:auto;
+            background-color: blue;
+        } */
+        /* (0<=599px) */
+        /* @media screen and (max-width:599px){
+            .demo{
+                background-color: red;
+            }
+        }
+        @media screen and (min-width:600px) and (max-width: 768px) {
+             .demo{
+                background-color: black;
+            }
+            
+        } */
+         /* @media screen and (min-width: 1200px){
+            ....
+         }
+         @media screen and (max-width: 992px) {
+            
+         } */
+
+
+
+
+
+/* Extra small devices (phones, 600px and down) */
+/* @media only screen and (max-width: 600px) {...} */
+/* <=600px */
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+/* @media only screen and (min-width: 600px) and (max-width:767.9999999px ){...} */
+/* >= 600px ---> 767.9999999 */
+
+
+/* Medium devices (landscape tablets, 768px and up) */
+/* @media only screen and (min-width: 768px) {...} */
+/* >=768px --> 991.99999 */
+
+/* Large devices (laptops/desktops, 992px and up) */
+/* @media only screen and (min-width: 992px) {...} */
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+/* @media only screen and (min-width: 1200px) {...} */
+/* ////////////////////////////////////////////////////////////////////// */
+.parent{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.card{
+    width: 30%;
+    height: 40vh;
+    margin:auto;
+    background-color: blue;
+    margin: 10px
+}
+@media screen and (max-width: 599px) {
+    .parent{
+        flex-direction: column;
+    }
+    .card{
+        width: 100%
+    }
+}
+@media screen and (min-width: 600px) and (max-width: 767px){
+    .parent{
+        flex-direction: row;
+    }
+    .card{
+        width: 40%
+    }
+}

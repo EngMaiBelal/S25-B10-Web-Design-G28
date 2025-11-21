@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+    <style>
+        .card{
+            width: 150px;
+            height:150px;
+            border: 2px solid black
+        }
+        .red{
+            background-color: red;
+            position: absolute;
+            bottom: 0px;
+            right: 0px;
+        }
+        .red-parent{
+            position: relative;
+        }
+         .green{
+            background-color: green;
+            position:sticky;
+            top:0px;
+        }
+         .blue{
+            background-color: blue;
+        }
+         .orange{
+            background-color: orange;
+        }
+        .parent{
+            background-color: yellow;
+            border:2px solid black;
+            width: 200px;
+            height:200px;
+        }
+
+        /*position fixed move based on the view port with or without parent*/
+        /*position sticky fixed to the end it`s parent*/
+        /*position absolute
+            case 1 ---> without parent, parent static 
+            case 2 ---> parent not static 
+            move based on it`s parent
+        
+        */
+    </style>
+</head>
+<body>
+    <div class="red-parent parent">
+        <div class="card red"></div>
+    </div>
+    <div class="green-parent parent">
+        <div class="card green"></div>
+    </div>
+    <div class="blue-parent parent">
+        <div class="card blue"></div>
+    </div>
+    <div class="orange-parent parent">
+        <div class="card orange"></div>
+    </div>
+</body>
+</html>

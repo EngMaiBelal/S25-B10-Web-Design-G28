@@ -1,0 +1,26 @@
+
+.header{
+    background-image: url("../day3/assets/images/4k-wallpaper-architecture-background-1308624.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color:white;
+    text-align:center;
+    font-family: arial;
+    
+}
+h1{
+    font-size: 60px;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding-top: 100px;
+}
+.container{
+    width: 70%;
+    margin: auto;
+}
+.content{
+    background-color: blueviolet;
+    height:100vh;
+    /* margin-top: 50px; */
+}

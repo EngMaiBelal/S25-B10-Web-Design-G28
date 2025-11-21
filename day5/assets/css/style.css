@@ -1,0 +1,158 @@
+*{
+    box-sizing:border-box;
+}
+.main-color{
+    color:black;
+}
+.secondery-color{
+    color:green;
+}
+.main-bg{
+    background-color: gray;
+}
+.secondery-bg{
+    background-color: blueviolet;
+}
+
+/*Start sec1*/
+
+
+
+
+
+
+
+/*end sec1*/
+a:hover{
+    color: blue;
+}
+/* .pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+} */
+/* body{
+  font-family: "Pacifico", cursive;
+
+} */
+/* h1:hover + div{
+    display:block;
+} */
+.demo{
+    /* 314*274 */
+    width: 300px;
+    height: 260px;
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    border: 2px solid black;
+    font-size: 20px;
+    line-height: 20px;
+    margin: 20px;
+
+    /* display:none; */
+}
+
+/* unvisited --> blue
+visited --> purple
+active --> red */
+/* a:link{
+    color: red;
+}
+a:visited{
+    color: orange
+}
+a:hover{
+    color:black;
+}
+a:active{
+    color: green
+} */
+
+#fLink{
+    text-decoration: none;
+    color: blue;
+    background-color: white;
+    border: 2px solid blue;
+    padding: 5px 10px;
+    
+}
+#fLink:hover{
+    background-color: blue;
+    color:white;
+    border: 2px solid black
+}
+#ahmed{
+    color: blue;
+    font-size: 20px;
+    /* width: 100px; */
+    /* background-color: aqua; */
+}
+#ahmed:hover{
+    color:black;
+}
+/* https://cdnjs.com/libraries/font-awesome */
+/* https://fontawesome.com/ */
+table{
+    width: 60%;
+    margin: auto;
+    font-size: 25px;
+
+}
+
+td{
+    border: 2px solid #ddd;
+    height: 50px;
+    text-align: center;
+    vertical-align: middle;
+}
+tr:nth-child(even){
+    background-color: #ddd;
+}
+.container{
+    width: 60%;
+    margin:auto
+}
+/* ul{
+    list-style-type: square;
+   
+}
+ol{
+    list-style-type: upper-alpha;
+    list-style-position: inside
+}
+li{
+     border: 2px solid black;
+} */
+
+ul{
+    list-style: none;
+    background-color: blue;
+    text-align:center;
+}
+ul li{
+    display: inline-block;
+    margin: 0 5px;
+    /* background-color: red; */
+}
+li a{
+
+    color:white;
+    text-decoration: none;
+}
+li a:hover{
+    color:greenyellow;
+}
+/* display 
+none , block , inline , inline block */
+/* overflow */
+.div-overflow{
+    width: 300px;
+    height: 200px;
+    border: 2px solid;
+    background-color: chocolate;
+    /* overflow: hidden; */
+    /* overflow-y:scroll; */
+    overflow: auto;
+    white-space: nowrap;
+}

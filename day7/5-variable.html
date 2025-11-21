@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --main-color: black; /*global*/
+            --secondery-color: white;
+        }
+        .container{
+            --x: 50px; /*/ local*/
+            --main-color: orange; /*override global*/
+            background-color: var(--main-color);
+            color: var(--secondery-color);
+            font-size: var(--x);
+        }
+        button{
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Lorem Ipsum</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam semper diam at erat pulvinar, at pulvinar felis blandit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam semper diam at erat pulvinar, at pulvinar felis blandit.</p>
+    </div>
+</body>
+</html>

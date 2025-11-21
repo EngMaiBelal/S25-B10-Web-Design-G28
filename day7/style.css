@@ -1,0 +1,119 @@
+/* selector::pesudo-element */
+/* p::first-line{
+    color: red;
+} */
+/* 
+p::first-letter{
+    color: red;
+    font-size: 25px;
+}
+
+h2::before{
+    content:"test "
+}
+
+h2::selection{
+    color:blue;
+    background-color: blueviolet;
+} */
+/* attribute selector */
+
+/* selectors[attributename] */
+/* a[target]{
+    color:red;
+} */
+/* [title]{
+    color:blue
+} */
+ /*exact value*/
+ /* a[target="_blank"]{
+    color: orange
+ } */
+
+/*specific word*/
+/* a[title~="test"]{
+color:red
+} */
+/* title=test, test-..... */
+/* [title|="test"]{
+color:red
+} */
+/*starts with specific value....*/
+/* [title^="tes"]{
+    color:red;
+} */
+/*....ends with specific value*/
+/* [title$="tes"]{
+    color:red;
+} */
+/*....contain with specific value...*/
+/* [title*="tes"]{
+    color:red;
+} */ 
+/* ////////////////////////////////////////////////////////// */
+/* transform */
+.demo{
+    width:500px;
+    height: 30vh;
+    font-size: 1.5rem;
+    background-color: black;
+    color:white;
+    margin: 50px auto;
+    padding: 0.25rem;
+    /* animation-name: omar;
+    animation-duration: 4s;
+    animation-delay: 2s; */
+    /* animation-iteration-count: 4; */
+    /* animation-direction: reverse;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both; */
+    animation: omar 4s ease-in-out 2s 1 reverse both, osama 5s ease 2s 1 normal both;
+    /* |normal --> forward
+    |reverse --> backword
+    |alternate --> forward then backword
+    |alternate-reverse --> backword then forward */
+    /* transition-property: background-color;
+    transition-duration: 4s; */
+    /* transition-delay: 5s; */
+    /* transition-timing-function: ease-in-out; */
+    /* transition: background-color 2s, transform 2s; */
+
+}
+.demo:hover{
+    /* background-color: blue; */
+    /* matrix(scaleX(), skewY(), skewX(), scaleY(), translateX(), translateY()). */
+    /* transform: matrix(1.5, 20, 0, 1, 0, 0 ); */
+     /* transform: matrix(1, 0, 0.5, 1, 50, 50); */
+    /* transform: rotate(-20deg) scale(1 ,1.2); */
+    /* transform: translate(200px, 100px); */
+    /* transform: translate(0 , 100px); */
+    /* transform: translateX(200px); */
+    /* transform: rotate(-20deg); */
+    /* transform: scale(1 ,1.2);
+    transform: rotate(-20deg); */
+    /* transform: scaleY(0.5); */
+    /* transform: scaleY(0.5); */
+    /* transform: skewX(-20deg);
+    transform: skew(20deg, 20deg); */
+}
+
+@keyframes omar {
+    /* from{background-color: blue;}
+    to{background-color: red;} */
+    /* 0%{background-color: red;transform:translate(0px,0px)} */
+    /* 30%{background-color: yellow;transform:translate(100px,0px)} */
+    /* 60%{background-color: blue;transform:translate(100px,100px)} */
+    /* 80%{background-color: pink;transform:translate(0px,100px)} */
+    /* 100%{background-color: rgb(4, 24, 246);transform:translate(0px,0px)} */
+    0%{background-color: red}
+    50%{background-color: yellow}
+    100%{background-color: blue}
+}
+
+@keyframes osama {
+    0%{transform:translate(0px, 0px)}
+    50%{transform:translate(100px, 0px)}
+    70%{transform:translate(100px, 100px)}
+    100%{transform:translate(0px, 0px)}
+
+}

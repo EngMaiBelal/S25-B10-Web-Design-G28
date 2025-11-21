@@ -1,0 +1,7 @@
+<!-- 
+html
+form submit -- welcome page  
+donont send data in url
+the last element is checkbox
+الساعه 9 صباحا
+-->

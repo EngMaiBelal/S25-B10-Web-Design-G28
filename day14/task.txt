@@ -1,0 +1,11 @@
+form validation 
+    form --> novalidate, html
+    https://preview.colorlib.com/?_gl=1*2vzfax*_ga*MjUwNDI2NDg4LjE3NTMwNTc3NzY.*_ga_SEKJ4E9T4H*czE3NTY5ODgxNjckbzEyJGcxJHQxNzU2OTg4MjY1JGoyNCRsMCRoMCRkWXBJemZ3RWFIeTBWbDZ6aDlYektWdHJCT3lBMkxaT09WZw..#pato
+    name => required, 3 ---> 50
+    phone => egypt regex 
+    email => text regex
+    date, time, people without value in html
+    use sweet alert, message
+todolist
+قبل الخميس الساعه 12 ليلا
+

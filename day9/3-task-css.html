@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            height:80vh;
+            color:white;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            gap: 0.25rem;
+            grid-template-areas: "card1 card2 card3" "card1 card2 card4" "card5 card5 card6";
+        }
+        .card1{
+            grid-area: card1
+        }
+        .card2{
+            grid-area: card2
+        }
+        .card3{
+            grid-area: card3
+        }
+        .card4{
+            grid-area: card4
+        }
+        .card5{
+            grid-area: card5
+        }
+        .card6{
+            grid-area: card6
+        }
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+       <div class="card card1" style="background-color: #f60404;">image1</div>
+        <div class="card card2" style="background-color: #f8068b;">image2</div>
+        <div class="card card3" style="background-color: #1901f2;">image3</div>
+        <div class="card card4" style="background-color: #f49e0a;">image4</div>
+        <div class="card card5" style="background-color: #01f2ca;">image5</div>
+        <div class="card card6" style="background-color: #070607;">image6</div>
+    
+    </div>
+</body>
+</html>
